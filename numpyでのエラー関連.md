@@ -22,6 +22,6 @@ with np.errstate(divide='ignore'):
 errstateとwithを使うことで、with内のエラーに対して無視することができる
 
 
-** 参考文献
+## 参考文献
 * [numpy.errstateで対数をとった時のwarningを無視する](https://www.wizard-notes.com/entry/python/numpy-errstate-log)
 * [【numpy】0除算のwarningを回避する](https://qiita.com/isuya/items/8a7297cf6e034d1e8fec)
