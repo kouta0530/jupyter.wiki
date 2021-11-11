@@ -22,3 +22,8 @@ today = np.datetime64(1,"Y")
 np.arange('2020-01','2020-02',dtype="dtype64[D]")
 ```
 np.arangeを使うことで、日付の配列も順々に取得することができる
+
+## 参考文献
+* [日付と時間](https://runebook.dev/ja/docs/numpy/reference/arrays.datetime)
+* [Datetimes and Timedeltas¶](https://numpy.org/doc/stable/reference/arrays.datetime.html)
+* [pandas.DataFrame, Seriesを時系列データとして処理](https://note.nkmk.me/python-pandas-time-series-datetimeindex/)
