@@ -1,5 +1,5 @@
 ## 文書分類の流れ
-1. 単語ごとに出現数を見る
+1. 単語ごとに出現数を見る  
 `from sklearn.feature_extraction.text import CountVectorizer`  
 `vec = CountVectorizer()`  
 `X = vec.fit_transform(sample)`
