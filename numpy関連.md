@@ -5,3 +5,4 @@
     - [組み込み関数](https://github.com/kouta0530/jupyter/wiki/numpy%E3%81%A8%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF%E9%96%A2%E6%95%B0)
 - 例外処理  
 　　- [seterrとerrstat](https://github.com/kouta0530/jupyter/wiki/numpy%E3%81%A7%E3%81%AE%E3%82%A8%E3%83%A9%E3%83%BC%E9%96%A2%E9%80%A3)
+- [iterableとジェネレーター関数](https://github.com/kouta0530/jupyter/wiki/fromiter%E3%81%A8iterable)
