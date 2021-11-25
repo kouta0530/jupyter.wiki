@@ -18,6 +18,17 @@ K(x,x′)=exp(−γ∥x−x′∥2)
 * gamma： RBFカーネルのパラメータ
 * C: コストパラメータ（誤分類の許容をしめす。小さいほど誤分類を許容する）
 
+## 多値分類
+
+OneVsRestClassifierで行う
+
+```
+>>> classif = OneVsRestClassifier(estimator=SVC(random_state=0))
+>>> classif.fit(X, y).predict(X)
+```
+
+* estimator： fitとpredictがあるオブジェクトを突っ込むらしい
+他のアルゴリズムの多値分類もこれでやる感じ？
 
 
 ## 参考文献
